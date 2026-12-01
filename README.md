@@ -109,6 +109,7 @@
 - [Frontend File Services | The Dialog SAP Tells You Not to Call, the 0 That Means OK in One Parameter and Cancel in the Next & the Authorization Flag Documented Both Ways](https://github.com/deepakjoshy/ABAP/tree/main/Frontend%20File%20Services#readme)
 - [Data Clusters | The ID That Is Case-Sensitive While the Names Inside It Are Not, the Housekeeping Job That Destroys the Cluster & the Compression Default That Inverts With the Medium](https://github.com/deepakjoshy/ABAP/tree/main/Data%20Clusters#readme)
 - [Controlled SAP LUW & Transactional Contracts | The Save Phase You Cannot Leave, the COMMIT WORK Whose Legality Depends on Who You Are & the Contract Checks That Are Switched Off in the Systems That Need Them Most](https://github.com/deepakjoshy/ABAP/tree/main/Controlled%20SAP%20LUW#readme)
+- [Meshes & Mesh Paths | The To-Many Association That Reads as One Row, the `*` That Returns Less Than `+` & the One Missing Word That Turns a Single-Row Delete Into a Bulk Delete](https://github.com/deepakjoshy/ABAP/tree/main/Meshes#readme)
 - [ABAP COMMIT/ROLLBACK Event]( https://github.com/deepakjoshy/ABAP/tree/main/Commit%20Work%20Events#readme )
 - [ABAP Trial to BTP Trial Connection Setup via Cloud Connector](https://github.com/deepakjoshy/ABAP/blob/059b73151c83c7ef9edccbd99c4e01893d52b3b5/ABAPTrial/SAP%20ABAP%20Trial%20to%20BTP%20Trial%20Connection%20Setup%20via%20Cloud%20Connector.pdf)
 - [gCTS Quick Setup Guide](https://github.com/deepakjoshy/ABAP/blob/b6c38fc830866b31be4a593e76e92c55503ab14a/gCTS/gCTS%20Setup%20-%20Playbook.pdf)
