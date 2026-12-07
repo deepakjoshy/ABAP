@@ -115,6 +115,7 @@
 - [Dynamic Program Development | The 36 Subroutine Pools You Cannot Free, the `sy-subrc = 8` That Already Rolled Back Your LUW & the Repository Write With No Authorization Check](https://github.com/deepakjoshy/ABAP/tree/main/Dynamic%20Program%20Development#readme)
 - [Extract Datasets | The `-2147483648` That Silently Becomes 0, the Group Key That Comes From a Different Statement Than Your `SORT` & the Dataset You Cannot Empty](https://github.com/deepakjoshy/ABAP/tree/main/Extract%20Datasets#readme)
 - [Logical Databases (LDB) | The `GET` That Reads Nodes You Never Declared, the Hidden Selection Field `LDB_PROCESS` Can Still Fill & the Work Area Reset to Hexadecimal Zero](https://github.com/deepakjoshy/ABAP/tree/main/Logical%20Databases#readme)
+- [Bit Expressions & `bit-set( )` | The Short Operand Padded on the Right, the Calculation Length Your Result Type Does Not Influence & the One-Byte Mask That Lands on the Wrong Byte](https://github.com/deepakjoshy/ABAP/tree/main/Bit%20Operations#readme)
 - [ABAP COMMIT/ROLLBACK Event]( https://github.com/deepakjoshy/ABAP/tree/main/Commit%20Work%20Events#readme )
 - [ABAP Trial to BTP Trial Connection Setup via Cloud Connector](https://github.com/deepakjoshy/ABAP/blob/059b73151c83c7ef9edccbd99c4e01893d52b3b5/ABAPTrial/SAP%20ABAP%20Trial%20to%20BTP%20Trial%20Connection%20Setup%20via%20Cloud%20Connector.pdf)
 - [gCTS Quick Setup Guide](https://github.com/deepakjoshy/ABAP/blob/b6c38fc830866b31be4a593e76e92c55503ab14a/gCTS/gCTS%20Setup%20-%20Playbook.pdf)
